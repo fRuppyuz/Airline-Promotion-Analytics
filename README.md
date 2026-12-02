@@ -52,7 +52,7 @@ No original company dataset is published in this repository. The source data mus
 6. Calculate and visualize load factor and daily pickup.
 7. Review patterns by route or route segment where permitted.
 
-See [`documentation/methodology.md`](documentation/methodology.md) for the detailed workflow.
+See [`documentation/methodology.md`](docs/methodology.md) for the detailed workflow.
 
 ## Key measures
 
